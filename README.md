@@ -207,3 +207,4 @@ Todo el avance clase a clase se documenta en [`bitacora/`](./bitacora/README.md)
 | [Sesión 3](./bitacora/Sesion-03.md) | 05-09-2026 | Visita a terreno |
 | [Sesión 4](./bitacora/Sesion-04.md) | 08-09-2026 | Ideación "¿Cómo podríamos...?" |
 | [Sesión 5](./bitacora/Sesion-05.md) | 22-09-2026 | Diseño del prototipo (ficha técnica) |
+| [Sesión 6](./bitacora/Sesion-06.md) | 03-12-2026 | Presentación final: app + tótem de acceso por QR |

@@ -18,7 +18,10 @@ En el stand del equipo se exhibió:
 - Una **figura física de la mascota** (el corazón verde de MediCita) como elemento de merchandising/identidad de marca.
 - Un cartel hecho a mano: **"Medicita Con Tigo"**.
 - Dos notebooks mostrando la app funcionando: una pantalla de bienvenida ("Hola, Benjamín") y la vista de **"Mis horas"**.
-- Credenciales/colgantes con el logo de MediCita y un código QR para cada integrante del equipo.
+- Credenciales/colgantes con el logo de MediCita y un código QR para cada integrante del equipo: cada una personalizada con el nombre de quien la portaba. *(imagen pendiente de subir)*
+- Un panel con la pregunta **"¿Qué te ofrece MediCita?"**, destacando: *"¿Sin hora? Solicita tu cita al llegar"*, *"No esperes a ciegas: fila virtual y avisos de disponibilidad"*, e información de contacto/consulta. *(imagen pendiente de subir)*
+- Un llavero/tarjeta con QR de acceso directo, con el texto **"Conoce MediCita — Escanea y explora la plataforma — Acceso directo a MediCita"**. *(imagen pendiente de subir)*
+- Una tablet mostrando una **página web publicada** del proyecto ("MediCita Contigo"), con la portada **"Tu salud, más cerca. Siempre Con Tigo."** *(imagen pendiente de subir)*
 
 ## 🖥️ El tótem: QR hacia la app
 

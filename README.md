@@ -54,6 +54,19 @@ Los CESFAM son la puerta de entrada a la atención primaria de salud. En Provide
 
 La demanda es alta: durante 2025 la Dirección de Salud de Providencia registró **506.774 prestaciones y atenciones**, un **11,7% más que en 2024**.
 
+### Ficha del establecimiento: CESFAM Dr. Alfonso Leng
+
+Según el registro nacional de prestadores de la Superintendencia de Salud:
+
+- **Dirección:** Manuel Montt N°303, Providencia, Región Metropolitana.
+- **Tipo de establecimiento:** Atención abierta (ambulatoria), de baja complejidad asistencial.
+- **Dependencia:** Corporación de Desarrollo Social de Providencia.
+- **Teléfono registrado:** +56 2 2706 7000.
+
+Fuente: [Superintendencia de Salud — Datos del Prestador: Centro de Salud Familiar Dr. Alfonso Leng](https://www.superdesalud.gob.cl/registro/centro-de-salud-familiar-dr-alfonso-leng/) *(consultado en diciembre de 2026)*.
+
+> ⚠️ Nota: un listado de vacunatorios del MINSAL identifica la misma dirección como "Consultorio Dental Alfonso Leng", lo que sugiere que el mismo recinto aloja más de un servicio o programa. No se encontraron, en esta búsqueda, estadísticas públicas específicas de Alfonso Leng sobre inasistencias o tiempos de reagendamiento — ese dato sigue pendiente de validar directamente con el CESFAM (ver "Lo que todavía necesitamos investigar").
+
 ## ¿Cómo se agendan hoy las citas?
 
 Providencia cuenta con dos canales principales:

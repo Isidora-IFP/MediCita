@@ -28,8 +28,11 @@ Una pieza central de esta presentación fue el concepto del **tótem físico**: 
 
 Esta sesión marca la presentación final del proyecto desarrollado durante el curso Capstone Intermedio 2026: desde la investigación inicial del problema de reagendamiento en los CESFAM de Providencia (Sesión 1), pasando por la definición del problema, la visita a terreno, la ideación y el diseño del prototipo (Sesiones 2 a 5), hasta llegar a una aplicación funcional y el concepto del tótem de acceso por QR.
 
+## 🔗 Relación con el diseño del prototipo
+
+La arquitectura funcional detrás de la app y el tótem mostrados en esta presentación ya había quedado definida en la [Sesión 5](./Sesion-05.md): el esquema de entradas (cancelación o inasistencia), el motor de reasignación con sus reglas de filtrado, y las salidas con panel y bitácora de auditoría. El tótem con QR es la materialización física del canal "presencial" contemplado desde esa ficha técnica.
+
 ## ➡️ Próximos pasos
 
-- [ ] Documentar en detalle la arquitectura final de la app y del tótem (si no quedó ya cubierta en una sesión anterior).
 - [ ] Agregar fotos o capturas adicionales de la app en funcionamiento, si se cuenta con ellas.
-- [ ] Recoger feedback recibido durante la presentación, si lo hubo.
+- [ ] Recoger y documentar el feedback recibido durante la presentación, si lo hubo.

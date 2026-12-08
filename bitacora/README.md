@@ -13,5 +13,6 @@ Cada sesión es un archivo `Sesion-XX.md` que sigue la [plantilla](./PLANTILLA.m
 | 03 | [Sesión 3](./Sesion-03.md) | 05-09-2026 | Visita a terreno: Corporación de Desarrollo Social de Providencia. |
 | 04 | [Sesión 4](./Sesion-04.md) | 08-09-2026 | Ideación "¿Cómo podríamos...?": primeras ideas de solución. |
 | 05 | [Sesión 5](./Sesion-05.md) | 22-09-2026 | Diseño del prototipo: propuesta, esquemático, arquitectura mínima y próximo test. |
+| 06 | [Sesión 6](./Sesion-06.md) | 03-12-2026 | Presentación final del proyecto: la app y el tótem de acceso por QR. |
 
 > Para agregar una nueva sesión: copia `PLANTILLA.md` como `Sesion-XX.md`, complétala al final de cada clase, y agrega la fila correspondiente en esta tabla.
